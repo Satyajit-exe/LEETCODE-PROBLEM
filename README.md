@@ -17,4 +17,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Satyajit-exe/LEETCODE-PROBLEM/tree/master/0125-valid-palindrome) |
+## Math
+|  |
+| ------- |
+| [2235-add-two-integers](https://github.com/Satyajit-exe/LEETCODE-PROBLEM/tree/master/2235-add-two-integers) |
 <!---LeetCode Topics End-->
