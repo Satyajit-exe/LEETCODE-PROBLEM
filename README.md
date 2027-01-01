@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Satyajit-exe/LEETCODE-PROBLEM/tree/master/0001-two-sum) |
+| [0136-single-number](https://github.com/Satyajit-exe/LEETCODE-PROBLEM/tree/master/0136-single-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -22,4 +23,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2235-add-two-integers](https://github.com/Satyajit-exe/LEETCODE-PROBLEM/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/Satyajit-exe/LEETCODE-PROBLEM/tree/master/2469-convert-the-temperature) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Satyajit-exe/LEETCODE-PROBLEM/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
